@@ -1,0 +1,14 @@
+[project]
+name = "mlx-sidecar-server"
+version = "0.1.0"
+requires-python = ">=3.12.3, <3.13"
+dependencies = [
+    "httpx>=0.28.1",
+    "mlx-audio[server]==0.3.1",
+    "setuptools<81",
+    "soundfile>=0.13.1",
+    "webrtcvad>=2.0.10",
+]
+
+[tool.uv]
+prerelease = "allow"

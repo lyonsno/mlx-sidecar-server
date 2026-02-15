@@ -1,0 +1,125 @@
+# ----------------------------
+# Python / bytecode / caches
+# ----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.pytype/
+.pyre/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+
+# ----------------------------
+# Virtual environments
+# ----------------------------
+.venv/
+venv/
+ENV/
+env/
+
+# ----------------------------
+# Build / packaging artifacts
+# ----------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+.wheels/
+
+# ----------------------------
+# Jupyter / IPython
+# ----------------------------
+.ipynb_checkpoints/
+.ipython/
+profile_default/
+
+# ----------------------------
+# uv (project + cache)
+# ----------------------------
+# uv creates a lockfile; keep it tracked.
+# uv.lock
+
+# Local uv cache dirs (varies by setup; safe to ignore if they appear in repo)
+.uv/
+.uv_cache/
+uv-cache/
+.uv-venv/
+
+# ----------------------------
+# MLX / ML artifacts (logs, checkpoints, datasets)
+# ----------------------------
+# Adjust to your actual folder names as needed.
+checkpoints/
+checkpoint/
+ckpt/
+runs/
+logs/
+wandb/
+mlruns/
+lightning_logs/
+tensorboard/
+tb_logs/
+datasets/
+data/
+outputs/
+results/
+
+# Model files / weights
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+*.mlmodel
+*.tflite
+
+# Numpy / data dumps
+*.npy
+*.npz
+
+# ----------------------------
+# Zed editor
+# ----------------------------
+.zed/
+.zed-settings.json
+.zed-workspace
+*.zed
+
+# ----------------------------
+# OS / editor misc
+# ----------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code / JetBrains (in case collaborators use them)
+.vscode/
+.idea/
+*.iml
+
+# ----------------------------
+# Secrets / env files
+# ----------------------------
+.env
+.env.*
+!.env.example
+
+# ----------------------------
+# Assets
+# ----------------------------
+*.wav
+*.m4a
+*.mp3
